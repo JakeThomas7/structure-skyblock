@@ -1,0 +1,28 @@
+{
+  "required": true,
+  "package": "com.jacobthomas.structureskyblock.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": [
+    "CreeperPowerAccessor",
+    "EnderDragonFightMixin",
+    "FireworkRocketEntityMixin",
+    "GravityProcessorMixin",
+    "IglooPieceMixin",
+    "LivingEntityMixin",
+    "OceanRuinPieceMixin",
+    "PlayerMixin",
+    "ScatteredFeaturePieceAccessor",
+    "StructurePieceMixin",
+    "WoodlandMansionStructureMixin"
+  ],
+  "client": [
+    "client.ClientPacketListenerMixin",
+    "client.CreeperRenderStateMixin",
+    "client.HumanoidMobRendererMixin",
+    "client.HumanoidModelMixin",
+    "client.HumanoidRenderStateMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

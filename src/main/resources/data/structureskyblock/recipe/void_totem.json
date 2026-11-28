@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "G": "minecraft:gold_ingot",
+    "P": "minecraft:phantom_membrane",
+    "E": "minecraft:ender_pearl"
+  },
+  "pattern": [
+    "GPG",
+    "PEP",
+    "GPG"
+  ],
+  "result": {
+    "id": "structureskyblock:void_totem"
+  }
+}

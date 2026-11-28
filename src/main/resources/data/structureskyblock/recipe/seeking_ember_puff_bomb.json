@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    "structureskyblock:ember_puff",
+    "structureskyblock:redstone_bottle",
+    "#structureskyblock:gliders"
+  ],
+  "result": {
+    "id": "structureskyblock:seeking_ember_puff_bomb",
+    "count": 1
+  }
+}

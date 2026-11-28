@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "structureskyblock:item/reinforced_silk_glider_broken"
+  }
+}

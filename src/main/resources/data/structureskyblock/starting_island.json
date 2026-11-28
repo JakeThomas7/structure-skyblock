@@ -1,0 +1,2155 @@
+{
+  "source_world": "New World",
+  "blocks": [
+    {
+      "pos": [
+        -8,
+        224,
+        1
+      ],
+      "state": {
+        "id": "minecraft:grass_block"
+      }
+    },
+    {
+      "pos": [
+        -8,
+        224,
+        2
+      ],
+      "state": {
+        "id": "minecraft:grass_block"
+      }
+    },
+    {
+      "pos": [
+        -7,
+        223,
+        1
+      ],
+      "state": {
+        "id": "minecraft:dirt"
+      }
+    },
+    {
+      "pos": [
+        -7,
+        224,
+        0
+      ],
+      "state": {
+        "id": "minecraft:grass_block"
+      }
+    },
+    {
+      "pos": [
+        -7,
+        224,
+        1
+      ],
+      "state": {
+        "id": "minecraft:grass_block"
+      }
+    },
+    {
+      "pos": [
+        -7,
+        224,
+        2
+      ],
+      "state": {
+        "id": "minecraft:grass_block"
+      }
+    },
+    {
+      "pos": [
+        -7,
+        224,
+        3
+      ],
+      "state": {
+        "id": "minecraft:grass_block"
+      }
+    },
+    {
+      "pos": [
+        -7,
+        225,
+        1
+      ],
+      "state": {
+        "id": "minecraft:chest",
+        "properties": {
+          "waterlogged": "false",
+          "facing": "east",
+          "type": "single"
+        }
+      }
+    },
+    {
+      "pos": [
+        -7,
+        225,
+        2
+      ],
+      "state": {
+        "id": "minecraft:campfire",
+        "properties": {
+          "waterlogged": "false",
+          "signal_fire": "false",
+          "lit": "true",
+          "facing": "west"
+        }
+      }
+    },
+    {
+      "pos": [
+        -6,
+        224,
+        1
+      ],
+      "state": {
+        "id": "minecraft:grass_block"
+      }
+    },
+    {
+      "pos": [
+        -6,
+        224,
+        2
+      ],
+      "state": {
+        "id": "minecraft:grass_block"
+      }
+    },
+    {
+      "pos": [
+        -3,
+        224,
+        -2
+      ],
+      "state": {
+        "id": "minecraft:grass_block"
+      }
+    },
+    {
+      "pos": [
+        -3,
+        224,
+        -1
+      ],
+      "state": {
+        "id": "minecraft:grass_block"
+      }
+    },
+    {
+      "pos": [
+        -3,
+        224,
+        0
+      ],
+      "state": {
+        "id": "minecraft:grass_block"
+      }
+    },
+    {
+      "pos": [
+        -3,
+        225,
+        -2
+      ],
+      "state": {
+        "id": "minecraft:short_grass"
+      }
+    },
+    {
+      "pos": [
+        -3,
+        225,
+        -1
+      ],
+      "state": {
+        "id": "minecraft:short_grass"
+      }
+    },
+    {
+      "pos": [
+        -3,
+        228,
+        -2
+      ],
+      "state": {
+        "id": "minecraft:oak_leaves",
+        "properties": {
+          "waterlogged": "false",
+          "distance": "3",
+          "persistent": "false"
+        }
+      }
+    },
+    {
+      "pos": [
+        -3,
+        228,
+        -1
+      ],
+      "state": {
+        "id": "minecraft:oak_leaves",
+        "properties": {
+          "waterlogged": "false",
+          "distance": "2",
+          "persistent": "false"
+        }
+      }
+    },
+    {
+      "pos": [
+        -3,
+        228,
+        0
+      ],
+      "state": {
+        "id": "minecraft:oak_leaves",
+        "properties": {
+          "waterlogged": "false",
+          "distance": "3",
+          "persistent": "false"
+        }
+      }
+    },
+    {
+      "pos": [
+        -3,
+        228,
+        1
+      ],
+      "state": {
+        "id": "minecraft:oak_leaves",
+        "properties": {
+          "waterlogged": "false",
+          "distance": "4",
+          "persistent": "false"
+        }
+      }
+    },
+    {
+      "pos": [
+        -3,
+        229,
+        -3
+      ],
+      "state": {
+        "id": "minecraft:oak_leaves",
+        "properties": {
+          "waterlogged": "false",
+          "distance": "4",
+          "persistent": "false"
+        }
+      }
+    },
+    {
+      "pos": [
+        -3,
+        229,
+        -2
+      ],
+      "state": {
+        "id": "minecraft:oak_leaves",
+        "properties": {
+          "waterlogged": "false",
+          "distance": "3",
+          "persistent": "false"
+        }
+      }
+    },
+    {
+      "pos": [
+        -3,
+        229,
+        -1
+      ],
+      "state": {
+        "id": "minecraft:oak_leaves",
+        "properties": {
+          "waterlogged": "false",
+          "distance": "2",
+          "persistent": "false"
+        }
+      }
+    },
+    {
+      "pos": [
+        -3,
+        229,
+        0
+      ],
+      "state": {
+        "id": "minecraft:oak_leaves",
+        "properties": {
+          "waterlogged": "false",
+          "distance": "3",
+          "persistent": "false"
+        }
+      }
+    },
+    {
+      "pos": [
+        -2,
+        223,
+        -2
+      ],
+      "state": {
+        "id": "minecraft:dirt"
+      }
+    },
+    {
+      "pos": [
+        -2,
+        223,
+        -1
+      ],
+      "state": {
+        "id": "minecraft:dirt"
+      }
+    },
+    {
+      "pos": [
+        -2,
+        223,
+        0
+      ],
+      "state": {
+        "id": "minecraft:dirt"
+      }
+    },
+    {
+      "pos": [
+        -2,
+        224,
+        -4
+      ],
+      "state": {
+        "id": "minecraft:grass_block"
+      }
+    },
+    {
+      "pos": [
+        -2,
+        224,
+        -3
+      ],
+      "state": {
+        "id": "minecraft:grass_block"
+      }
+    },
+    {
+      "pos": [
+        -2,
+        224,
+        -2
+      ],
+      "state": {
+        "id": "minecraft:grass_block"
+      }
+    },
+    {
+      "pos": [
+        -2,
+        224,
+        -1
+      ],
+      "state": {
+        "id": "minecraft:grass_block"
+      }
+    },
+    {
+      "pos": [
+        -2,
+        224,
+        0
+      ],
+      "state": {
+        "id": "minecraft:grass_block"
+      }
+    },
+    {
+      "pos": [
+        -2,
+        224,
+        1
+      ],
+      "state": {
+        "id": "minecraft:grass_block"
+      }
+    },
+    {
+      "pos": [
+        -2,
+        225,
+        -4
+      ],
+      "state": {
+        "id": "minecraft:short_grass"
+      }
+    },
+    {
+      "pos": [
+        -2,
+        225,
+        -3
+      ],
+      "state": {
+        "id": "minecraft:cornflower"
+      }
+    },
+    {
+      "pos": [
+        -2,
+        225,
+        -2
+      ],
+      "state": {
+        "id": "minecraft:short_grass"
+      }
+    },
+    {
+      "pos": [
+        -2,
+        228,
+        -3
+      ],
+      "state": {
+        "id": "minecraft:oak_leaves",
+        "properties": {
+          "waterlogged": "false",
+          "distance": "3",
+          "persistent": "false"
+        }
+      }
+    },
+    {
+      "pos": [
+        -2,
+        228,
+        -2
+      ],
+      "state": {
+        "id": "minecraft:oak_leaves",
+        "properties": {
+          "waterlogged": "false",
+          "distance": "2",
+          "persistent": "false"
+        }
+      }
+    },
+    {
+      "pos": [
+        -2,
+        228,
+        -1
+      ],
+      "state": {
+        "id": "minecraft:oak_leaves",
+        "properties": {
+          "waterlogged": "false",
+          "distance": "1",
+          "persistent": "false"
+        }
+      }
+    },
+    {
+      "pos": [
+        -2,
+        228,
+        0
+      ],
+      "state": {
+        "id": "minecraft:oak_leaves",
+        "properties": {
+          "waterlogged": "false",
+          "distance": "2",
+          "persistent": "false"
+        }
+      }
+    },
+    {
+      "pos": [
+        -2,
+        228,
+        1
+      ],
+      "state": {
+        "id": "minecraft:oak_leaves",
+        "properties": {
+          "waterlogged": "false",
+          "distance": "3",
+          "persistent": "false"
+        }
+      }
+    },
+    {
+      "pos": [
+        -2,
+        229,
+        -3
+      ],
+      "state": {
+        "id": "minecraft:oak_leaves",
+        "properties": {
+          "waterlogged": "false",
+          "distance": "3",
+          "persistent": "false"
+        }
+      }
+    },
+    {
+      "pos": [
+        -2,
+        229,
+        -2
+      ],
+      "state": {
+        "id": "minecraft:oak_leaves",
+        "properties": {
+          "waterlogged": "false",
+          "distance": "2",
+          "persistent": "false"
+        }
+      }
+    },
+    {
+      "pos": [
+        -2,
+        229,
+        -1
+      ],
+      "state": {
+        "id": "minecraft:oak_leaves",
+        "properties": {
+          "waterlogged": "false",
+          "distance": "1",
+          "persistent": "false"
+        }
+      }
+    },
+    {
+      "pos": [
+        -2,
+        229,
+        0
+      ],
+      "state": {
+        "id": "minecraft:oak_leaves",
+        "properties": {
+          "waterlogged": "false",
+          "distance": "2",
+          "persistent": "false"
+        }
+      }
+    },
+    {
+      "pos": [
+        -2,
+        229,
+        1
+      ],
+      "state": {
+        "id": "minecraft:oak_leaves",
+        "properties": {
+          "waterlogged": "false",
+          "distance": "3",
+          "persistent": "false"
+        }
+      }
+    },
+    {
+      "pos": [
+        -2,
+        230,
+        -1
+      ],
+      "state": {
+        "id": "minecraft:oak_leaves",
+        "properties": {
+          "waterlogged": "false",
+          "distance": "1",
+          "persistent": "false"
+        }
+      }
+    },
+    {
+      "pos": [
+        -2,
+        231,
+        -1
+      ],
+      "state": {
+        "id": "minecraft:oak_leaves",
+        "properties": {
+          "waterlogged": "false",
+          "distance": "2",
+          "persistent": "false"
+        }
+      }
+    },
+    {
+      "pos": [
+        -1,
+        223,
+        -3
+      ],
+      "state": {
+        "id": "minecraft:dirt"
+      }
+    },
+    {
+      "pos": [
+        -1,
+        223,
+        -2
+      ],
+      "state": {
+        "id": "minecraft:dirt"
+      }
+    },
+    {
+      "pos": [
+        -1,
+        223,
+        -1
+      ],
+      "state": {
+        "id": "minecraft:dirt"
+      }
+    },
+    {
+      "pos": [
+        -1,
+        223,
+        0
+      ],
+      "state": {
+        "id": "minecraft:dirt"
+      }
+    },
+    {
+      "pos": [
+        -1,
+        223,
+        1
+      ],
+      "state": {
+        "id": "minecraft:dirt"
+      }
+    },
+    {
+      "pos": [
+        -1,
+        224,
+        -4
+      ],
+      "state": {
+        "id": "minecraft:grass_block"
+      }
+    },
+    {
+      "pos": [
+        -1,
+        224,
+        -3
+      ],
+      "state": {
+        "id": "minecraft:dirt"
+      }
+    },
+    {
+      "pos": [
+        -1,
+        224,
+        -2
+      ],
+      "state": {
+        "id": "minecraft:grass_block"
+      }
+    },
+    {
+      "pos": [
+        -1,
+        224,
+        -1
+      ],
+      "state": {
+        "id": "minecraft:dirt"
+      }
+    },
+    {
+      "pos": [
+        -1,
+        224,
+        0
+      ],
+      "state": {
+        "id": "minecraft:grass_block"
+      }
+    },
+    {
+      "pos": [
+        -1,
+        224,
+        1
+      ],
+      "state": {
+        "id": "minecraft:grass_block"
+      }
+    },
+    {
+      "pos": [
+        -1,
+        224,
+        2
+      ],
+      "state": {
+        "id": "minecraft:grass_block"
+      }
+    },
+    {
+      "pos": [
+        -1,
+        225,
+        -3
+      ],
+      "state": {
+        "id": "minecraft:oak_log",
+        "properties": {
+          "axis": "x"
+        }
+      }
+    },
+    {
+      "pos": [
+        -1,
+        225,
+        -1
+      ],
+      "state": {
+        "id": "minecraft:oak_log"
+      }
+    },
+    {
+      "pos": [
+        -1,
+        225,
+        0
+      ],
+      "state": {
+        "id": "minecraft:straw_bed",
+        "properties": {
+          "part": "head",
+          "facing": "west",
+          "occupied": "false"
+        }
+      }
+    },
+    {
+      "pos": [
+        -1,
+        226,
+        -1
+      ],
+      "state": {
+        "id": "minecraft:oak_log"
+      }
+    },
+    {
+      "pos": [
+        -1,
+        227,
+        -1
+      ],
+      "state": {
+        "id": "minecraft:oak_log"
+      }
+    },
+    {
+      "pos": [
+        -1,
+        228,
+        -3
+      ],
+      "state": {
+        "id": "minecraft:oak_leaves",
+        "properties": {
+          "waterlogged": "false",
+          "distance": "2",
+          "persistent": "false"
+        }
+      }
+    },
+    {
+      "pos": [
+        -1,
+        228,
+        -2
+      ],
+      "state": {
+        "id": "minecraft:oak_leaves",
+        "properties": {
+          "waterlogged": "false",
+          "distance": "1",
+          "persistent": "false"
+        }
+      }
+    },
+    {
+      "pos": [
+        -1,
+        228,
+        -1
+      ],
+      "state": {
+        "id": "minecraft:oak_log"
+      }
+    },
+    {
+      "pos": [
+        -1,
+        228,
+        0
+      ],
+      "state": {
+        "id": "minecraft:oak_leaves",
+        "properties": {
+          "waterlogged": "false",
+          "distance": "1",
+          "persistent": "false"
+        }
+      }
+    },
+    {
+      "pos": [
+        -1,
+        228,
+        1
+      ],
+      "state": {
+        "id": "minecraft:oak_leaves",
+        "properties": {
+          "waterlogged": "false",
+          "distance": "2",
+          "persistent": "false"
+        }
+      }
+    },
+    {
+      "pos": [
+        -1,
+        229,
+        -3
+      ],
+      "state": {
+        "id": "minecraft:oak_leaves",
+        "properties": {
+          "waterlogged": "false",
+          "distance": "2",
+          "persistent": "false"
+        }
+      }
+    },
+    {
+      "pos": [
+        -1,
+        229,
+        -2
+      ],
+      "state": {
+        "id": "minecraft:oak_leaves",
+        "properties": {
+          "waterlogged": "false",
+          "distance": "1",
+          "persistent": "false"
+        }
+      }
+    },
+    {
+      "pos": [
+        -1,
+        229,
+        -1
+      ],
+      "state": {
+        "id": "minecraft:oak_log"
+      }
+    },
+    {
+      "pos": [
+        -1,
+        229,
+        0
+      ],
+      "state": {
+        "id": "minecraft:oak_leaves",
+        "properties": {
+          "waterlogged": "false",
+          "distance": "1",
+          "persistent": "false"
+        }
+      }
+    },
+    {
+      "pos": [
+        -1,
+        229,
+        1
+      ],
+      "state": {
+        "id": "minecraft:oak_leaves",
+        "properties": {
+          "waterlogged": "false",
+          "distance": "2",
+          "persistent": "false"
+        }
+      }
+    },
+    {
+      "pos": [
+        -1,
+        230,
+        -2
+      ],
+      "state": {
+        "id": "minecraft:oak_leaves",
+        "properties": {
+          "waterlogged": "false",
+          "distance": "1",
+          "persistent": "false"
+        }
+      }
+    },
+    {
+      "pos": [
+        -1,
+        230,
+        -1
+      ],
+      "state": {
+        "id": "minecraft:oak_log"
+      }
+    },
+    {
+      "pos": [
+        -1,
+        230,
+        0
+      ],
+      "state": {
+        "id": "minecraft:oak_leaves",
+        "properties": {
+          "waterlogged": "false",
+          "distance": "1",
+          "persistent": "false"
+        }
+      }
+    },
+    {
+      "pos": [
+        -1,
+        231,
+        -2
+      ],
+      "state": {
+        "id": "minecraft:oak_leaves",
+        "properties": {
+          "waterlogged": "false",
+          "distance": "2",
+          "persistent": "false"
+        }
+      }
+    },
+    {
+      "pos": [
+        -1,
+        231,
+        -1
+      ],
+      "state": {
+        "id": "minecraft:oak_leaves",
+        "properties": {
+          "waterlogged": "false",
+          "distance": "1",
+          "persistent": "false"
+        }
+      }
+    },
+    {
+      "pos": [
+        -1,
+        231,
+        0
+      ],
+      "state": {
+        "id": "minecraft:oak_leaves",
+        "properties": {
+          "waterlogged": "false",
+          "distance": "2",
+          "persistent": "false"
+        }
+      }
+    },
+    {
+      "pos": [
+        0,
+        223,
+        -4
+      ],
+      "state": {
+        "id": "minecraft:dirt"
+      }
+    },
+    {
+      "pos": [
+        0,
+        223,
+        -3
+      ],
+      "state": {
+        "id": "minecraft:dirt"
+      }
+    },
+    {
+      "pos": [
+        0,
+        223,
+        -2
+      ],
+      "state": {
+        "id": "minecraft:dirt"
+      }
+    },
+    {
+      "pos": [
+        0,
+        223,
+        -1
+      ],
+      "state": {
+        "id": "minecraft:dirt"
+      }
+    },
+    {
+      "pos": [
+        0,
+        223,
+        0
+      ],
+      "state": {
+        "id": "minecraft:dirt"
+      }
+    },
+    {
+      "pos": [
+        0,
+        223,
+        1
+      ],
+      "state": {
+        "id": "minecraft:dirt"
+      }
+    },
+    {
+      "pos": [
+        0,
+        223,
+        2
+      ],
+      "state": {
+        "id": "minecraft:dirt"
+      }
+    },
+    {
+      "pos": [
+        0,
+        224,
+        -4
+      ],
+      "state": {
+        "id": "minecraft:grass_block"
+      }
+    },
+    {
+      "pos": [
+        0,
+        224,
+        -3
+      ],
+      "state": {
+        "id": "minecraft:dirt"
+      }
+    },
+    {
+      "pos": [
+        0,
+        224,
+        -2
+      ],
+      "state": {
+        "id": "minecraft:grass_block"
+      }
+    },
+    {
+      "pos": [
+        0,
+        224,
+        -1
+      ],
+      "state": {
+        "id": "minecraft:grass_block"
+      }
+    },
+    {
+      "pos": [
+        0,
+        224,
+        0
+      ],
+      "state": {
+        "id": "minecraft:grass_block"
+      }
+    },
+    {
+      "pos": [
+        0,
+        224,
+        1
+      ],
+      "state": {
+        "id": "minecraft:grass_block"
+      }
+    },
+    {
+      "pos": [
+        0,
+        224,
+        2
+      ],
+      "state": {
+        "id": "minecraft:grass_block"
+      }
+    },
+    {
+      "pos": [
+        0,
+        225,
+        -4
+      ],
+      "state": {
+        "id": "minecraft:short_grass"
+      }
+    },
+    {
+      "pos": [
+        0,
+        225,
+        -3
+      ],
+      "state": {
+        "id": "minecraft:oak_log",
+        "properties": {
+          "axis": "x"
+        }
+      }
+    },
+    {
+      "pos": [
+        0,
+        225,
+        0
+      ],
+      "state": {
+        "id": "minecraft:straw_bed",
+        "properties": {
+          "part": "foot",
+          "facing": "west",
+          "occupied": "false"
+        }
+      }
+    },
+    {
+      "pos": [
+        0,
+        225,
+        1
+      ],
+      "state": {
+        "id": "minecraft:lantern"
+      }
+    },
+    {
+      "pos": [
+        0,
+        225,
+        2
+      ],
+      "state": {
+        "id": "minecraft:short_grass"
+      }
+    },
+    {
+      "pos": [
+        0,
+        228,
+        -3
+      ],
+      "state": {
+        "id": "minecraft:oak_leaves",
+        "properties": {
+          "waterlogged": "false",
+          "distance": "3",
+          "persistent": "false"
+        }
+      }
+    },
+    {
+      "pos": [
+        0,
+        228,
+        -2
+      ],
+      "state": {
+        "id": "minecraft:oak_leaves",
+        "properties": {
+          "waterlogged": "false",
+          "distance": "2",
+          "persistent": "false"
+        }
+      }
+    },
+    {
+      "pos": [
+        0,
+        228,
+        -1
+      ],
+      "state": {
+        "id": "minecraft:oak_leaves",
+        "properties": {
+          "waterlogged": "false",
+          "distance": "1",
+          "persistent": "false"
+        }
+      }
+    },
+    {
+      "pos": [
+        0,
+        228,
+        0
+      ],
+      "state": {
+        "id": "minecraft:oak_leaves",
+        "properties": {
+          "waterlogged": "false",
+          "distance": "2",
+          "persistent": "false"
+        }
+      }
+    },
+    {
+      "pos": [
+        0,
+        228,
+        1
+      ],
+      "state": {
+        "id": "minecraft:oak_leaves",
+        "properties": {
+          "waterlogged": "false",
+          "distance": "3",
+          "persistent": "false"
+        }
+      }
+    },
+    {
+      "pos": [
+        0,
+        229,
+        -3
+      ],
+      "state": {
+        "id": "minecraft:oak_leaves",
+        "properties": {
+          "waterlogged": "false",
+          "distance": "3",
+          "persistent": "false"
+        }
+      }
+    },
+    {
+      "pos": [
+        0,
+        229,
+        -2
+      ],
+      "state": {
+        "id": "minecraft:oak_leaves",
+        "properties": {
+          "waterlogged": "false",
+          "distance": "2",
+          "persistent": "false"
+        }
+      }
+    },
+    {
+      "pos": [
+        0,
+        229,
+        -1
+      ],
+      "state": {
+        "id": "minecraft:oak_leaves",
+        "properties": {
+          "waterlogged": "false",
+          "distance": "1",
+          "persistent": "false"
+        }
+      }
+    },
+    {
+      "pos": [
+        0,
+        229,
+        0
+      ],
+      "state": {
+        "id": "minecraft:oak_leaves",
+        "properties": {
+          "waterlogged": "false",
+          "distance": "2",
+          "persistent": "false"
+        }
+      }
+    },
+    {
+      "pos": [
+        0,
+        229,
+        1
+      ],
+      "state": {
+        "id": "minecraft:oak_leaves",
+        "properties": {
+          "waterlogged": "false",
+          "distance": "3",
+          "persistent": "false"
+        }
+      }
+    },
+    {
+      "pos": [
+        0,
+        230,
+        -1
+      ],
+      "state": {
+        "id": "minecraft:oak_leaves",
+        "properties": {
+          "waterlogged": "false",
+          "distance": "1",
+          "persistent": "false"
+        }
+      }
+    },
+    {
+      "pos": [
+        0,
+        231,
+        -1
+      ],
+      "state": {
+        "id": "minecraft:oak_leaves",
+        "properties": {
+          "waterlogged": "false",
+          "distance": "2",
+          "persistent": "false"
+        }
+      }
+    },
+    {
+      "pos": [
+        1,
+        223,
+        -3
+      ],
+      "state": {
+        "id": "minecraft:dirt"
+      }
+    },
+    {
+      "pos": [
+        1,
+        223,
+        -2
+      ],
+      "state": {
+        "id": "minecraft:dirt"
+      }
+    },
+    {
+      "pos": [
+        1,
+        223,
+        -1
+      ],
+      "state": {
+        "id": "minecraft:dirt"
+      }
+    },
+    {
+      "pos": [
+        1,
+        223,
+        0
+      ],
+      "state": {
+        "id": "minecraft:dirt"
+      }
+    },
+    {
+      "pos": [
+        1,
+        223,
+        1
+      ],
+      "state": {
+        "id": "minecraft:dirt"
+      }
+    },
+    {
+      "pos": [
+        1,
+        223,
+        2
+      ],
+      "state": {
+        "id": "minecraft:dirt"
+      }
+    },
+    {
+      "pos": [
+        1,
+        223,
+        3
+      ],
+      "state": {
+        "id": "minecraft:dirt"
+      }
+    },
+    {
+      "pos": [
+        1,
+        224,
+        -4
+      ],
+      "state": {
+        "id": "minecraft:grass_block"
+      }
+    },
+    {
+      "pos": [
+        1,
+        224,
+        -3
+      ],
+      "state": {
+        "id": "minecraft:dirt"
+      }
+    },
+    {
+      "pos": [
+        1,
+        224,
+        -2
+      ],
+      "state": {
+        "id": "minecraft:grass_block"
+      }
+    },
+    {
+      "pos": [
+        1,
+        224,
+        -1
+      ],
+      "state": {
+        "id": "minecraft:grass_block"
+      }
+    },
+    {
+      "pos": [
+        1,
+        224,
+        0
+      ],
+      "state": {
+        "id": "minecraft:grass_block"
+      }
+    },
+    {
+      "pos": [
+        1,
+        224,
+        1
+      ],
+      "state": {
+        "id": "minecraft:grass_block"
+      }
+    },
+    {
+      "pos": [
+        1,
+        224,
+        2
+      ],
+      "state": {
+        "id": "minecraft:water"
+      }
+    },
+    {
+      "pos": [
+        1,
+        224,
+        3
+      ],
+      "state": {
+        "id": "minecraft:water"
+      }
+    },
+    {
+      "pos": [
+        1,
+        225,
+        -3
+      ],
+      "state": {
+        "id": "minecraft:oak_log",
+        "properties": {
+          "axis": "x"
+        }
+      }
+    },
+    {
+      "pos": [
+        1,
+        228,
+        -3
+      ],
+      "state": {
+        "id": "minecraft:oak_leaves",
+        "properties": {
+          "waterlogged": "false",
+          "distance": "4",
+          "persistent": "false"
+        }
+      }
+    },
+    {
+      "pos": [
+        1,
+        228,
+        -2
+      ],
+      "state": {
+        "id": "minecraft:oak_leaves",
+        "properties": {
+          "waterlogged": "false",
+          "distance": "3",
+          "persistent": "false"
+        }
+      }
+    },
+    {
+      "pos": [
+        1,
+        228,
+        -1
+      ],
+      "state": {
+        "id": "minecraft:oak_leaves",
+        "properties": {
+          "waterlogged": "false",
+          "distance": "2",
+          "persistent": "false"
+        }
+      }
+    },
+    {
+      "pos": [
+        1,
+        228,
+        0
+      ],
+      "state": {
+        "id": "minecraft:oak_leaves",
+        "properties": {
+          "waterlogged": "false",
+          "distance": "3",
+          "persistent": "false"
+        }
+      }
+    },
+    {
+      "pos": [
+        1,
+        229,
+        -3
+      ],
+      "state": {
+        "id": "minecraft:oak_leaves",
+        "properties": {
+          "waterlogged": "false",
+          "distance": "4",
+          "persistent": "false"
+        }
+      }
+    },
+    {
+      "pos": [
+        1,
+        229,
+        -2
+      ],
+      "state": {
+        "id": "minecraft:oak_leaves",
+        "properties": {
+          "waterlogged": "false",
+          "distance": "3",
+          "persistent": "false"
+        }
+      }
+    },
+    {
+      "pos": [
+        1,
+        229,
+        -1
+      ],
+      "state": {
+        "id": "minecraft:oak_leaves",
+        "properties": {
+          "waterlogged": "false",
+          "distance": "2",
+          "persistent": "false"
+        }
+      }
+    },
+    {
+      "pos": [
+        1,
+        229,
+        0
+      ],
+      "state": {
+        "id": "minecraft:oak_leaves",
+        "properties": {
+          "waterlogged": "false",
+          "distance": "3",
+          "persistent": "false"
+        }
+      }
+    },
+    {
+      "pos": [
+        1,
+        229,
+        1
+      ],
+      "state": {
+        "id": "minecraft:oak_leaves",
+        "properties": {
+          "waterlogged": "false",
+          "distance": "4",
+          "persistent": "false"
+        }
+      }
+    },
+    {
+      "pos": [
+        2,
+        223,
+        -2
+      ],
+      "state": {
+        "id": "minecraft:dirt"
+      }
+    },
+    {
+      "pos": [
+        2,
+        223,
+        -1
+      ],
+      "state": {
+        "id": "minecraft:dirt"
+      }
+    },
+    {
+      "pos": [
+        2,
+        223,
+        0
+      ],
+      "state": {
+        "id": "minecraft:dirt"
+      }
+    },
+    {
+      "pos": [
+        2,
+        223,
+        1
+      ],
+      "state": {
+        "id": "minecraft:dirt"
+      }
+    },
+    {
+      "pos": [
+        2,
+        223,
+        2
+      ],
+      "state": {
+        "id": "minecraft:dirt"
+      }
+    },
+    {
+      "pos": [
+        2,
+        223,
+        3
+      ],
+      "state": {
+        "id": "minecraft:dirt"
+      }
+    },
+    {
+      "pos": [
+        2,
+        224,
+        -3
+      ],
+      "state": {
+        "id": "minecraft:grass_block"
+      }
+    },
+    {
+      "pos": [
+        2,
+        224,
+        -2
+      ],
+      "state": {
+        "id": "minecraft:grass_block"
+      }
+    },
+    {
+      "pos": [
+        2,
+        224,
+        -1
+      ],
+      "state": {
+        "id": "minecraft:grass_block"
+      }
+    },
+    {
+      "pos": [
+        2,
+        224,
+        0
+      ],
+      "state": {
+        "id": "minecraft:grass_block"
+      }
+    },
+    {
+      "pos": [
+        2,
+        224,
+        1
+      ],
+      "state": {
+        "id": "minecraft:water"
+      }
+    },
+    {
+      "pos": [
+        2,
+        224,
+        2
+      ],
+      "state": {
+        "id": "minecraft:water"
+      }
+    },
+    {
+      "pos": [
+        2,
+        224,
+        3
+      ],
+      "state": {
+        "id": "minecraft:water"
+      }
+    },
+    {
+      "pos": [
+        2,
+        224,
+        4
+      ],
+      "state": {
+        "id": "minecraft:farmland",
+        "properties": {
+          "moisture": "7"
+        }
+      }
+    },
+    {
+      "pos": [
+        2,
+        225,
+        -1
+      ],
+      "state": {
+        "id": "minecraft:campfire",
+        "properties": {
+          "waterlogged": "false",
+          "signal_fire": "false",
+          "lit": "true",
+          "facing": "south"
+        }
+      }
+    },
+    {
+      "pos": [
+        2,
+        225,
+        4
+      ],
+      "state": {
+        "id": "minecraft:wheat",
+        "properties": {
+          "age": "7"
+        }
+      }
+    },
+    {
+      "pos": [
+        3,
+        223,
+        -1
+      ],
+      "state": {
+        "id": "minecraft:dirt"
+      }
+    },
+    {
+      "pos": [
+        3,
+        223,
+        0
+      ],
+      "state": {
+        "id": "minecraft:dirt"
+      }
+    },
+    {
+      "pos": [
+        3,
+        223,
+        1
+      ],
+      "state": {
+        "id": "minecraft:dirt"
+      }
+    },
+    {
+      "pos": [
+        3,
+        223,
+        2
+      ],
+      "state": {
+        "id": "minecraft:dirt"
+      }
+    },
+    {
+      "pos": [
+        3,
+        223,
+        3
+      ],
+      "state": {
+        "id": "minecraft:dirt"
+      }
+    },
+    {
+      "pos": [
+        3,
+        224,
+        -2
+      ],
+      "state": {
+        "id": "minecraft:grass_block"
+      }
+    },
+    {
+      "pos": [
+        3,
+        224,
+        -1
+      ],
+      "state": {
+        "id": "minecraft:grass_block"
+      }
+    },
+    {
+      "pos": [
+        3,
+        224,
+        0
+      ],
+      "state": {
+        "id": "minecraft:grass_block"
+      }
+    },
+    {
+      "pos": [
+        3,
+        224,
+        1
+      ],
+      "state": {
+        "id": "minecraft:farmland",
+        "properties": {
+          "moisture": "7"
+        }
+      }
+    },
+    {
+      "pos": [
+        3,
+        224,
+        2
+      ],
+      "state": {
+        "id": "minecraft:water"
+      }
+    },
+    {
+      "pos": [
+        3,
+        224,
+        3
+      ],
+      "state": {
+        "id": "minecraft:water"
+      }
+    },
+    {
+      "pos": [
+        3,
+        224,
+        4
+      ],
+      "state": {
+        "id": "minecraft:farmland",
+        "properties": {
+          "moisture": "7"
+        }
+      }
+    },
+    {
+      "pos": [
+        3,
+        225,
+        0
+      ],
+      "state": {
+        "id": "minecraft:dandelion"
+      }
+    },
+    {
+      "pos": [
+        3,
+        225,
+        1
+      ],
+      "state": {
+        "id": "minecraft:wheat",
+        "properties": {
+          "age": "7"
+        }
+      }
+    },
+    {
+      "pos": [
+        3,
+        225,
+        4
+      ],
+      "state": {
+        "id": "minecraft:wheat",
+        "properties": {
+          "age": "7"
+        }
+      }
+    },
+    {
+      "pos": [
+        4,
+        223,
+        1
+      ],
+      "state": {
+        "id": "minecraft:dirt"
+      }
+    },
+    {
+      "pos": [
+        4,
+        223,
+        2
+      ],
+      "state": {
+        "id": "minecraft:dirt"
+      }
+    },
+    {
+      "pos": [
+        4,
+        224,
+        0
+      ],
+      "state": {
+        "id": "minecraft:grass_block"
+      }
+    },
+    {
+      "pos": [
+        4,
+        224,
+        1
+      ],
+      "state": {
+        "id": "minecraft:grass_block"
+      }
+    },
+    {
+      "pos": [
+        4,
+        224,
+        2
+      ],
+      "state": {
+        "id": "minecraft:farmland",
+        "properties": {
+          "moisture": "7"
+        }
+      }
+    },
+    {
+      "pos": [
+        4,
+        224,
+        3
+      ],
+      "state": {
+        "id": "minecraft:farmland",
+        "properties": {
+          "moisture": "7"
+        }
+      }
+    },
+    {
+      "pos": [
+        4,
+        225,
+        1
+      ],
+      "state": {
+        "id": "minecraft:short_grass"
+      }
+    },
+    {
+      "pos": [
+        4,
+        225,
+        2
+      ],
+      "state": {
+        "id": "minecraft:wheat",
+        "properties": {
+          "age": "7"
+        }
+      }
+    },
+    {
+      "pos": [
+        4,
+        225,
+        3
+      ],
+      "state": {
+        "id": "minecraft:wheat",
+        "properties": {
+          "age": "7"
+        }
+      }
+    }
+  ],
+  "chest": {
+    "pos": [
+      -7,
+      225,
+      1
+    ],
+    "items": [
+      {
+        "count": 1,
+        "Slot": 1,
+        "id": "minecraft:leather"
+      },
+      {
+        "count": 1,
+        "Slot": 5,
+        "id": "structureskyblock:ember_puff"
+      },
+      {
+        "count": 1,
+        "Slot": 13,
+        "id": "structureskyblock:void_totem"
+      },
+      {
+        "count": 1,
+        "Slot": 20,
+        "id": "structureskyblock:ember_puff"
+      },
+      {
+        "count": 1,
+        "Slot": 23,
+        "id": "structureskyblock:wood_glider"
+      },
+      {
+        "count": 1,
+        "Slot": 25,
+        "id": "structureskyblock:redstone_bottle"
+      },
+      {
+        "count": 4,
+        "Slot": 16,
+        "id": "structureskyblock:seeking_ember_puff_bomb"
+      }
+    ]
+  }
+}

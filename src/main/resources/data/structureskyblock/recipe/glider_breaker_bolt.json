@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    "structureskyblock:ember_puff",
+    "minecraft:arrow"
+  ],
+  "result": {
+    "id": "structureskyblock:glider_breaker_bolt",
+    "count": 1
+  }
+}

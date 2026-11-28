@@ -1,0 +1,17 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_ember_puff": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [{"items": "structureskyblock:ember_puff"}]
+      }
+    },
+    "has_the_recipe": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {"recipes": "structureskyblock:ember_bomb"}
+    }
+  },
+  "requirements": [["has_ember_puff", "has_the_recipe"]],
+  "rewards": {"recipes": ["structureskyblock:ember_bomb"]}
+}

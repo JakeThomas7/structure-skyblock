@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "W": "minecraft:string",
+    "C": "minecraft:copper_ingot",
+    "S": "minecraft:stick"
+  },
+  "pattern": [
+    "WCW",
+    "WSW",
+    "S S"
+  ],
+  "result": {
+    "id": "structureskyblock:reinforced_silk_glider"
+  }
+}

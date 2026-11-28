@@ -1,0 +1,10 @@
+{
+  "layers": {
+    "wings": [
+      {
+        "texture": "structureskyblock:phantom_wings",
+        "use_player_texture": false
+      }
+    ]
+  }
+}

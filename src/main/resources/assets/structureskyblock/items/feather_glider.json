@@ -1,0 +1,14 @@
+{
+  "model": {
+    "type": "minecraft:condition",
+    "property": "minecraft:broken",
+    "on_false": {
+      "type": "minecraft:model",
+      "model": "structureskyblock:item/feather_glider"
+    },
+    "on_true": {
+      "type": "minecraft:model",
+      "model": "structureskyblock:item/feather_glider_broken"
+    }
+  }
+}

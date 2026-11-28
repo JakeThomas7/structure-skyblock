@@ -1,0 +1,28 @@
+{
+  "dimensions": {
+    "minecraft:overworld": {
+      "type": "minecraft:overworld",
+      "generator": {
+        "type": "structureskyblock:sky",
+        "biome": "minecraft:plains",
+        "kind": "overworld"
+      }
+    },
+    "minecraft:the_nether": {
+      "type": "minecraft:the_nether",
+      "generator": {
+        "type": "structureskyblock:sky",
+        "biome": "minecraft:nether_wastes",
+        "kind": "nether"
+      }
+    },
+    "minecraft:the_end": {
+      "type": "minecraft:the_end",
+      "generator": {
+        "type": "structureskyblock:sky",
+        "biome": "minecraft:the_end",
+        "kind": "end"
+      }
+    }
+  }
+}
