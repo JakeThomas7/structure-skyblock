@@ -20,7 +20,7 @@ import net.minecraft.world.phys.Vec3;
 public final class SeekingEmberPuffBomb extends ThrowableItemProjectile {
     private static final double SEEK_RADIUS = 16.0;
     private static final double HIT_RADIUS = 1.5;
-    private static final int MAX_FLIGHT_TICKS = 100;
+    private static final int MAX_FLIGHT_TICKS = 200;
     public static final float FLIGHT_SPEED = 1.0F;
     private static final double TURN_WEIGHT = 0.45;
 
