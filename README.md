@@ -21,6 +21,12 @@ Requires Java 25. From this directory:
 ./gradlew runClient
 ```
 
+Development clients use the name `Dev` by default. To join another development client over LAN, give one client a different name:
+
+```sh
+./gradlew runClient -PdevUsername=JakeThomas7
+```
+
 The built mod jar is in `build/libs/`. Gameplay and world-generation details are recorded in [CLAUDE.md](CLAUDE.md).
 
 The mod code is marked **All Rights Reserved** in `gradle.properties`. `TEMPLATE_LICENSE.txt` covers the NeoForge MDK template files only.
