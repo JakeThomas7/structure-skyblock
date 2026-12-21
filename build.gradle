@@ -54,6 +54,9 @@ neoForge {
             if (project.hasProperty('devUsername')) {
                 programArguments.addAll '--username', project.property('devUsername').toString()
             }
+            if (project.hasProperty('authenticatedDev')) {
+                devLogin = true
+            }
             if (project.hasProperty('quickPlayWorld')) {
                 programArguments.addAll '--quickPlaySingleplayer', project.property('quickPlayWorld').toString()
             }

@@ -21,11 +21,19 @@ Requires Java 25. From this directory:
 ./gradlew runClient
 ```
 
-Development clients use the name `Dev` by default. To join another development client over LAN, give one client a different name:
+Development clients use the offline name `Dev` by default. You can change that name for local testing:
 
 ```sh
 ./gradlew runClient -PdevUsername=JakeThomas7
 ```
+
+Changing the name does not sign the client into Minecraft. To join a LAN world from another development client, run an authenticated client instead:
+
+```sh
+./gradlew runClient -PauthenticatedDev=true
+```
+
+On first launch, follow the Microsoft sign-in prompt in the terminal. Use a different Minecraft account from anyone already in the world.
 
 The built mod jar is in `build/libs/`. Gameplay and world-generation details are recorded in [CLAUDE.md](CLAUDE.md).
 
